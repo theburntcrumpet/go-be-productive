@@ -1,0 +1,8 @@
+# Binary
+go-be-productive
+
+# Session data
+*.json
+
+# macOS
+.DS_Store
